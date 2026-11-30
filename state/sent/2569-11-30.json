@@ -1,10 +1,10 @@
 {
-  "sent_at": "2026-11-30T10:33:00+07:00",
-  "time_label": "10.00 น.",
-  "image": "https://raw.githubusercontent.com/The-MasterZ/tak-water-report/main/reports/2569-11-30_1000_v2.jpg",
-  "machine": "แก้ไขในแชต (ที่ทำงาน)",
+  "sent_at": "2026-11-30T11:05:30+07:00",
+  "time_label": "11.00 น.",
+  "image": "https://raw.githubusercontent.com/The-MasterZ/tak-water-report/main/reports/2569-11-30_1100.jpg",
+  "machine": "ส่งเพิ่ม 11.00 น. (สั่งในแชต)",
   "message_ids": [
-    "642866470313525606",
-    "642866470011273227"
+    "642869742977417534",
+    "642869743061566125"
   ]
 }
