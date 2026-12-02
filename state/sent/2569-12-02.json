@@ -1,0 +1,9 @@
+{
+  "sent_at": "2026-12-02T11:12:32+07:00",
+  "time_label": "11.00 น.",
+  "image": "อัปโหลดรูปไม่สำเร็จ (Command '['git', '-C', '/home/claude/tak-water-report', '-c', 'push.negotiate=true', 'push', '-q', 'origin', 'main']' returned non-zero exit status 1.) → ส่งข้อความอย่างเดียว",
+  "machine": "สำรอง (บ้าน)",
+  "message_ids": [
+    "643160360312635937"
+  ]
+}
