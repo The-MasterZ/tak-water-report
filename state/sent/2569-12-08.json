@@ -1,10 +1,23 @@
 {
-  "sent_at": "2026-12-08T10:08:55+07:00",
-  "time_label": "10.00 น.",
-  "image": "https://raw.githubusercontent.com/The-MasterZ/tak-water-report/main/reports/2569-12-08_1000.jpg",
+  "sent_at": "2026-12-08T09:53:44+07:00",
+  "time_label": "09.00 น.",
+  "image": "https://raw.githubusercontent.com/The-MasterZ/tak-water-report/main/reports/2569-12-08_0900.jpg",
   "machine": "หลัก (ที่ทำงาน)",
   "message_ids": [
-    "644023687745372817",
-    "644023687813005640"
+    "644022159190524690",
+    "644022159475999164"
+  ],
+  "corrections": [
+    {
+      "sent_at": "2026-12-08T10:08:55+07:00",
+      "time_label": "10.00 น.",
+      "image": "https://raw.githubusercontent.com/The-MasterZ/tak-water-report/main/reports/2569-12-08_1000.jpg",
+      "machine": "หลัก (ที่ทำงาน)",
+      "message_ids": [
+        "644023687745372817",
+        "644023687813005640"
+      ],
+      "note": "ฉบับปรับปรุง 10.00 น.: ดึงข้อมูลใหม่ (ผู้ใช้สั่งส่งซ้ำในแชต)"
+    }
   ]
 }
